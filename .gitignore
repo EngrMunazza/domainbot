@@ -1,0 +1,16 @@
+# Environment
+.env
+venv/
+
+# Vectorstore
+vectorstore_db/
+
+# Generated files
+scraped_data.html
+scraped_data.json
+__pycache__/
+*.pyc
+*.pyo
+
+# Pinecone/FastEmbed cache
+.fastembed_cache/

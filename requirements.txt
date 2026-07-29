@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+lxml
+langchain-groq
+langgraph
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+pinecone
+streamlit
+pillow
+langchain-ollama
+langchain-google-genai
